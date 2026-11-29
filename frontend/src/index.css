@@ -1,0 +1,100 @@
+/* ==============================
+   MEWA - GLOBAL STYLES
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #7655e8;
+  --primary-hover: #6242d4;
+
+  --background: #111329;
+  --background-light: #191d3a;
+
+  --text-dark: #171936;
+  --text-light: #ffffff;
+  --text-muted: #9295ad;
+
+  --success: #16b8a6;
+  --danger: #ef5350;
+
+  --card-background: #ffffff;
+  --border-color: #e9e9f2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f6fc;
+  color: var(--text-dark);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Smooth page transitions */
+
+.page-content {
+  animation: pageEnter 0.5s ease;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5b9ee;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Selection */
+
+::selection {
+  background: #7655e8;
+  color: white;
+}

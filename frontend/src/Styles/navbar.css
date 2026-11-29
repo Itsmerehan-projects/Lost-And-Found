@@ -1,0 +1,258 @@
+/* ================================
+   MEWA NAVBAR
+================================ */
+
+.app-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  padding: 15px 5%;
+  background: rgba(17, 19, 41, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  transition: all 0.3s ease;
+}
+
+/* BRAND */
+
+.app-navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  text-decoration: none;
+}
+
+.app-navbar .navbar-brand:hover {
+  color: #ffffff;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #7655e8, #16b8b0);
+  color: #ffffff;
+  font-size: 19px;
+}
+
+.brand-highlight {
+  color: #9879ff;
+}
+
+/* NAVIGATION LINKS */
+
+.app-navbar .navbar-nav {
+  align-items: center;
+  gap: 8px;
+}
+
+.app-navbar .nav-link {
+  position: relative;
+  padding: 10px 14px !important;
+  color: #a6a9c2;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.app-navbar .nav-link:hover {
+  color: #ffffff;
+}
+
+.app-navbar .nav-link::after {
+  position: absolute;
+  right: 14px;
+  bottom: 4px;
+  left: 14px;
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, #7655e8, #16b8b0);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.app-navbar .nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* BRAND BUTTON */
+
+.btn-brand {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #7655e8;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn-brand:hover {
+  transform: translateY(-2px);
+  background: #886cf2;
+  color: #ffffff;
+  box-shadow: 0 7px 20px rgba(118, 85, 232, 0.3);
+}
+
+/* USER NAME */
+
+.app-navbar .navbar-text {
+  color: #c4c6d8;
+  font-size: 13px;
+}
+
+/* LOGOUT BUTTON */
+
+.app-navbar .btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.app-navbar .btn-outline-light:hover {
+  border-color: #7655e8;
+  background: #7655e8;
+  color: #ffffff;
+}
+
+/* MOBILE TOGGLER */
+
+.app-navbar .navbar-toggler {
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: none;
+}
+
+.app-navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.app-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 2px rgba(118, 85, 232, 0.3);
+}
+
+/* MOBILE MENU */
+
+@media (max-width: 991px) {
+
+  .app-navbar {
+    padding: 12px 5%;
+  }
+
+  .app-navbar .navbar-collapse {
+    padding: 18px 0 8px;
+  }
+
+  .app-navbar .navbar-nav {
+    align-items: stretch;
+    gap: 5px;
+  }
+
+  .app-navbar .nav-link {
+    padding: 12px !important;
+  }
+
+  .app-navbar .nav-link::after {
+    display: none;
+  }
+
+  .app-navbar .btn-brand {
+    display: inline-block;
+    margin-top: 10px;
+    text-align: center;
+  }
+}
+
+/* MEWA BRAND */
+
+.app-navbar .navbar-brand {
+  font-size: 23px !important;
+}
+
+/* USER WELCOME */
+
+.app-navbar .user-welcome-text {
+  padding: 8px 12px;
+  color: #c4c6d8;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* LOGOUT BUTTON */
+
+.app-navbar .navbar-logout-button {
+  padding: 9px 19px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.app-navbar .navbar-logout-button:hover {
+  border-color: #7655e8;
+  background: #7655e8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(118, 85, 232, 0.25);
+}
+
+@media (max-width: 991px) {
+  .app-navbar .user-welcome-text {
+    padding: 12px;
+  }
+
+  .app-navbar .navbar-logout-button {
+    margin-top: 10px;
+    width: 100%;
+  }
+}
+/* Tracking and notification navigation */
+
+.notification-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  position: relative;
+}
+
+.notification-bell {
+  font-size: 21px;
+  line-height: 1;
+}
+
+.notification-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 50px;
+  background: #7655E8;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.notification-nav-link:hover .notification-bell {
+  transform: translateY(-2px);
+}
+
+.notification-bell {
+  transition: transform 0.2s ease;
+}

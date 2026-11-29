@@ -1,0 +1,654 @@
+/* =====================================
+   MEWA - USER DASHBOARD
+   Modern Dark SaaS Theme
+===================================== */
+
+.user-dashboard {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  padding: 55px 6%;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(118, 85, 232, 0.15),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 90% 70%,
+      rgba(22, 184, 176, 0.09),
+      transparent 30%
+    ),
+    linear-gradient(135deg, #111329, #151936, #111329);
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.user-dashboard-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Background glow */
+
+.dashboard-glow {
+  position: absolute;
+  z-index: -1;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.17;
+  pointer-events: none;
+  animation: dashboardGlow 9s ease-in-out infinite alternate;
+}
+
+.dashboard-glow-one {
+  top: 100px;
+  left: -180px;
+  background: #7655e8;
+}
+
+.dashboard-glow-two {
+  top: 550px;
+  right: -180px;
+  background: #16b8b0;
+  animation-delay: 2s;
+}
+
+@keyframes dashboardGlow {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(45px);
+  }
+}
+
+/* =====================================
+   WELCOME SECTION
+===================================== */
+
+.user-welcome {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 310px;
+  padding: 45px 50px;
+  margin-bottom: 55px;
+  overflow: hidden;
+  border: 1px solid rgba(152, 125, 247, 0.25);
+  border-radius: 24px;
+  background:
+    radial-gradient(
+      circle at 85% 50%,
+      rgba(118, 85, 232, 0.23),
+      transparent 35%
+    ),
+    linear-gradient(120deg, #1b2044, #24214d);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.user-dashboard-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #b7a7ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.welcome-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16b8b0;
+  box-shadow: 0 0 12px rgba(22, 184, 176, 0.7);
+}
+
+.user-welcome h1 {
+  margin: 20px 0 13px;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  overflow-wrap: anywhere;
+}
+
+.user-welcome h1 span {
+  color: #a18bff;
+}
+
+.user-welcome p {
+  max-width: 550px;
+  margin-bottom: 18px;
+  color: #b2b7d0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Primary button */
+
+.user-primary-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 12px;
+  padding: 13px 21px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: linear-gradient(110deg, #7655e8, #6548d0);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  box-shadow: 0 7px 20px rgba(118, 85, 232, 0.25);
+  transition: 0.3s ease;
+}
+
+.user-primary-button span {
+  font-size: 19px;
+  line-height: 1;
+}
+
+.user-primary-button:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(110deg, #896cf0, #7655e8);
+  color: #ffffff;
+  box-shadow: 0 12px 25px rgba(118, 85, 232, 0.35);
+}
+
+/* =====================================
+   WELCOME DECORATION
+===================================== */
+
+.welcome-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 280px;
+  height: 240px;
+  margin-left: 20px;
+}
+
+.welcome-orbit {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(172, 153, 255, 0.3);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  animation: orbitRotate 18s linear infinite;
+}
+
+.orbit-two {
+  width: 155px;
+  height: 155px;
+  border-style: dashed;
+  border-color: rgba(22, 184, 176, 0.4);
+  animation: orbitRotate 25s linear infinite reverse;
+}
+
+@keyframes orbitRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.welcome-main-icon {
+  display: grid;
+  place-items: center;
+  width: 105px;
+  height: 105px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 30px;
+  background: linear-gradient(135deg, #7655e8, #423b8c);
+  font-size: 48px;
+  box-shadow: 0 15px 40px rgba(118, 85, 232, 0.35);
+  animation: welcomeFloat 4s ease-in-out infinite;
+}
+
+.welcome-floating-icon {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 47px;
+  height: 47px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 14px;
+  background: rgba(42, 48, 91, 0.95);
+  font-size: 22px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  animation: welcomeFloat 4s ease-in-out infinite;
+}
+
+.floating-icon-one {
+  top: 15px;
+  right: 30px;
+}
+
+.floating-icon-two {
+  bottom: 20px;
+  left: 20px;
+  animation-delay: 1s;
+}
+
+.floating-icon-three {
+  right: 10px;
+  bottom: 35px;
+  animation-delay: 2s;
+}
+
+@keyframes welcomeFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+.user-actions-section {
+  margin-bottom: 50px;
+}
+
+.user-section-heading {
+  margin-bottom: 25px;
+}
+
+.user-section-label {
+  color: #a18bff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.user-section-heading h2 {
+  margin: 8px 0;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.user-section-heading p {
+  margin: 0;
+  color: #969dbb;
+  font-size: 13px;
+}
+
+/* =====================================
+   DASHBOARD CARDS
+===================================== */
+
+.user-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.user-dashboard-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+  padding: 25px;
+  border: 1px solid rgba(151, 157, 205, 0.15);
+  border-radius: 18px;
+  background: rgba(27, 32, 66, 0.85);
+  backdrop-filter: blur(10px);
+  animation: dashboardCardAppear 0.6s ease both;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.user-dashboard-card:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.user-dashboard-card:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+@keyframes dashboardCardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.user-dashboard-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(152, 125, 247, 0.5);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.2);
+}
+
+.user-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.user-card-icon {
+  display: grid;
+  place-items: center;
+  width: 53px;
+  height: 53px;
+  border-radius: 15px;
+  font-size: 25px;
+}
+
+.purple-icon {
+  background: rgba(118, 85, 232, 0.18);
+  border: 1px solid rgba(118, 85, 232, 0.2);
+}
+
+.green-icon {
+  background: rgba(22, 184, 176, 0.13);
+  border: 1px solid rgba(22, 184, 176, 0.2);
+}
+
+.blue-icon {
+  background: rgba(67, 143, 245, 0.14);
+  border: 1px solid rgba(67, 143, 245, 0.2);
+}
+
+.user-card-number {
+  color: #626b91;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.user-dashboard-card h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.user-dashboard-card > p {
+  flex: 1;
+  margin: 0 0 20px;
+  color: #a3a8c2;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.user-card-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid rgba(151, 157, 205, 0.14);
+  color: #b7a7ff;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.user-card-link span {
+  font-size: 19px;
+  transition: transform 0.25s ease;
+}
+
+.user-card-link:hover {
+  color: #ffffff;
+}
+
+.user-card-link:hover span {
+  transform: translateX(5px);
+}
+
+/* =====================================
+   PROFILE CARD
+===================================== */
+
+.user-profile-card {
+  padding: 30px;
+  border: 1px solid rgba(151, 157, 205, 0.16);
+  border-radius: 19px;
+  background: rgba(27, 32, 66, 0.85);
+  backdrop-filter: blur(10px);
+}
+
+.profile-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(151, 157, 205, 0.15);
+}
+
+.profile-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(118, 85, 232, 0.17);
+  font-size: 22px;
+}
+
+.profile-heading h2 {
+  margin: 5px 0 0;
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.user-profile-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding: 24px 0;
+}
+
+.user-profile-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid rgba(151, 157, 205, 0.12);
+  border-radius: 12px;
+  background: rgba(17, 21, 47, 0.65);
+}
+
+.user-profile-row div {
+  min-width: 0;
+}
+
+.user-profile-row div span {
+  display: block;
+  margin-bottom: 8px;
+  color: #858dab;
+  font-size: 11px;
+}
+
+.user-profile-row strong {
+  display: block;
+  color: #e8e9f4;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.profile-detail-icon {
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+.profile-footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(151, 157, 205, 0.15);
+  color: #9ba3be;
+  font-size: 12px;
+}
+
+.profile-online-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16b8b0;
+  box-shadow: 0 0 10px rgba(22, 184, 176, 0.6);
+}
+
+/* =====================================
+   LOADING STATE
+===================================== */
+
+.user-dashboard-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #111329;
+  color: #a3a8c2;
+  text-align: center;
+}
+
+.user-dashboard-loading p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.dashboard-spinner {
+  width: 43px;
+  height: 43px;
+  border: 4px solid rgba(118, 85, 232, 0.2);
+  border-top-color: #987df7;
+  border-radius: 50%;
+  animation: dashboardSpin 0.8s linear infinite;
+}
+
+@keyframes dashboardSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+  .user-welcome {
+    padding: 38px;
+  }
+
+  .welcome-visual {
+    width: 220px;
+    transform: scale(0.85);
+  }
+
+  .user-profile-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 850px) {
+  .user-dashboard {
+    padding: 40px 5%;
+  }
+
+  .user-dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .welcome-visual {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .user-dashboard {
+    padding: 28px 16px;
+  }
+
+  .user-welcome {
+    min-height: auto;
+    padding: 28px 22px;
+    margin-bottom: 40px;
+  }
+
+  .user-welcome h1 {
+    font-size: 31px;
+  }
+
+  .user-dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .user-dashboard-card {
+    min-height: 235px;
+  }
+
+  .user-section-heading h2 {
+    font-size: 21px;
+  }
+
+  .user-profile-card {
+    padding: 21px;
+  }
+
+  .user-profile-details {
+    gap: 12px;
+  }
+
+  .user-profile-row {
+    padding: 13px;
+  }
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-glow,
+  .welcome-orbit,
+  .welcome-main-icon,
+  .welcome-floating-icon,
+  .user-dashboard-card,
+  .dashboard-spinner {
+    animation: none !important;
+  }
+
+  .user-dashboard-card,
+  .user-primary-button,
+  .user-card-link span {
+    transition: none !important;
+  }
+}
